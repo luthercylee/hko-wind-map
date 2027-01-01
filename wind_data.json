@@ -1,16 +1,16 @@
 {
-  "updated_at": "2027-01-01 16:02:57",
+  "updated_at": "2027-01-01 22:13:07",
   "records": [
     {
       "station": "Central Pier",
       "direction": "Northeast",
-      "speed": "11",
+      "speed": "12",
       "gust": "18"
     },
     {
       "station": "Chek Lap Kok",
       "direction": "Northeast",
-      "speed": "17",
+      "speed": "15",
       "gust": "22"
     },
     {
@@ -22,164 +22,164 @@
     {
       "station": "Cheung Chau Beach",
       "direction": "North",
-      "speed": "15",
-      "gust": "29"
+      "speed": "14",
+      "gust": "24"
     },
     {
       "station": "Green Island",
-      "direction": "Northeast",
-      "speed": "28",
-      "gust": "35"
+      "direction": "North",
+      "speed": "20",
+      "gust": "28"
     },
     {
       "station": "Hong Kong Sea School",
       "direction": "Northeast",
-      "speed": "17",
-      "gust": "24"
+      "speed": "18",
+      "gust": "29"
     },
     {
       "station": "Kai Tak",
-      "direction": "North",
-      "speed": "6",
-      "gust": "14"
+      "direction": "Northeast",
+      "speed": "12",
+      "gust": "19"
     },
     {
       "station": "King's Park",
       "direction": "Northeast",
-      "speed": "13",
-      "gust": "23"
+      "speed": "12",
+      "gust": "26"
     },
     {
       "station": "Lamma Island",
       "direction": "North",
-      "speed": "11",
-      "gust": "23"
+      "speed": "8",
+      "gust": "19"
     },
     {
       "station": "Lau Fau Shan",
       "direction": "Northeast",
-      "speed": "21",
-      "gust": "27"
+      "speed": "23",
+      "gust": "38"
     },
     {
       "station": "Ngong Ping",
       "direction": "East",
-      "speed": "25",
-      "gust": "28"
+      "speed": "28",
+      "gust": "30"
     },
     {
       "station": "North Point",
       "direction": "East",
-      "speed": "14",
-      "gust": "18"
+      "speed": "9",
+      "gust": "15"
     },
     {
       "station": "Peng Chau",
       "direction": "North",
-      "speed": "15",
-      "gust": "22"
+      "speed": "19",
+      "gust": "25"
     },
     {
       "station": "Sai Kung",
       "direction": "North",
-      "speed": "17",
-      "gust": "26"
+      "speed": "18",
+      "gust": "34"
     },
     {
       "station": "Sha Chau",
+      "direction": "North",
+      "speed": "30",
+      "gust": "44"
+    },
+    {
+      "station": "Sha Tin",
+      "direction": "Northeast",
+      "speed": "12",
+      "gust": "26"
+    },
+    {
+      "station": "Shek Kong",
+      "direction": "Northeast",
+      "speed": "10",
+      "gust": "17"
+    },
+    {
+      "station": "Stanley",
+      "direction": "North",
+      "speed": "8",
+      "gust": "19"
+    },
+    {
+      "station": "Star Ferry",
+      "direction": "Calm",
+      "speed": "",
+      "gust": "1"
+    },
+    {
+      "station": "Ta Kwu Ling",
+      "direction": "North",
+      "speed": "11",
+      "gust": "20"
+    },
+    {
+      "station": "Tai Mei Tuk",
+      "direction": "North",
+      "speed": "6",
+      "gust": "12"
+    },
+    {
+      "station": "Tai Po Kau",
+      "direction": "Southwest",
+      "speed": "5",
+      "gust": "9"
+    },
+    {
+      "station": "Tap Mun",
+      "direction": "North",
+      "speed": "14",
+      "gust": "27"
+    },
+    {
+      "station": "Tate's Cairn",
       "direction": "North",
       "speed": "27",
       "gust": "33"
     },
     {
-      "station": "Sha Tin",
-      "direction": "Northeast",
-      "speed": "10",
-      "gust": "18"
-    },
-    {
-      "station": "Shek Kong",
-      "direction": "Northeast",
-      "speed": "6",
-      "gust": "12"
-    },
-    {
-      "station": "Stanley",
-      "direction": "North",
-      "speed": "6",
-      "gust": "17"
-    },
-    {
-      "station": "Star Ferry",
-      "direction": "Variable",
-      "speed": "1",
-      "gust": "6"
-    },
-    {
-      "station": "Ta Kwu Ling",
-      "direction": "North",
-      "speed": "10",
-      "gust": "22"
-    },
-    {
-      "station": "Tai Mei Tuk",
-      "direction": "Northeast",
-      "speed": "8",
-      "gust": "16"
-    },
-    {
-      "station": "Tai Po Kau",
-      "direction": "Southwest",
-      "speed": "3",
-      "gust": "7"
-    },
-    {
-      "station": "Tap Mun",
-      "direction": "North",
-      "speed": "12",
-      "gust": "23"
-    },
-    {
-      "station": "Tate's Cairn",
-      "direction": "Northeast",
-      "speed": "23",
-      "gust": "30"
-    },
-    {
       "station": "Tseung Kwan O",
-      "direction": "North",
-      "speed": "6",
-      "gust": "21"
+      "direction": "East",
+      "speed": "14",
+      "gust": "28"
     },
     {
       "station": "Tsing Yi",
       "direction": "Northwest",
       "speed": "5",
-      "gust": "8"
+      "gust": "9"
     },
     {
       "station": "Tuen Mun",
       "direction": "Northeast",
-      "speed": "11",
-      "gust": "24"
+      "speed": "17",
+      "gust": "35"
     },
     {
       "station": "Waglan Island",
       "direction": "North",
-      "speed": "27",
-      "gust": "31"
+      "speed": "30",
+      "gust": "35"
     },
     {
       "station": "Wetland Park",
       "direction": "North",
-      "speed": "1",
-      "gust": "8"
+      "speed": "3",
+      "gust": "12"
     },
     {
       "station": "Wong Chuk Hang",
       "direction": "Variable",
-      "speed": "6",
-      "gust": "18"
+      "speed": "1",
+      "gust": "6"
     }
   ]
 }
